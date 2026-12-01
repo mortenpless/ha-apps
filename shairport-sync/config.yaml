@@ -1,5 +1,5 @@
 name: Shairport Sync
-version: "1.2.1"
+version: "1.2.2"
 slug: shairport_sync
 description: AirPlay receiver (official Shairport Sync image) with session interruption; sender volume drives the Pi master volume via a HA webhook
 url: https://github.com/mikebrady/shairport-sync

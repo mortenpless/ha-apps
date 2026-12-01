@@ -1,3 +1,6 @@
+## 1.2.2
+- Log verbosity 2 (temporary, for debugging).
+
 ## 1.2.1
 - Volume hook runs the HTTP call in the background.
 - Log verbosity 1 (temporary, for debugging).
