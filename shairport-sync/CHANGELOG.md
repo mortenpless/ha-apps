@@ -1,3 +1,6 @@
+## 1.2.3
+- Bind to the LAN interface (end0) only. Music Assistant connected via HA's internal Docker network and timing packets were lost, so its streams stayed silent.
+
 ## 1.2.2
 - Log verbosity 2 (temporary, for debugging).
 
