@@ -1,5 +1,5 @@
 name: Shairport Sync
-version: "1.0.0"
+version: "1.1.0"
 slug: shairport_sync
 description: AirPlay receiver (official Shairport Sync image) with session interruption and fixed volume
 url: https://github.com/mikebrady/shairport-sync
