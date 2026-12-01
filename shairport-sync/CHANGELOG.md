@@ -1,3 +1,7 @@
+## 1.2.1
+- Volume hook runs the HTTP call in the background.
+- Log verbosity 1 (temporary, for debugging).
+
 ## 1.2.0
 - Volume hook forwards the AirPlay volume to the Home Assistant webhook `shairport_airplay_volume`, so the sender's volume buttons control the master volume.
 
