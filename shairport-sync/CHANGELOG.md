@@ -1,3 +1,7 @@
+## 1.3.0
+- AirPlay name is now "Musik".
+- Debug logging removed again.
+
 ## 1.2.3
 - Bind to the LAN interface (end0) only. Music Assistant connected via HA's internal Docker network and timing packets were lost, so its streams stayed silent.
 
